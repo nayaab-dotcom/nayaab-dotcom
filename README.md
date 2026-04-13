@@ -1,16 +1,39 @@
-## Hi there 👋
+# 👋 Hey, I'm Abhi
 
-<!--
-**nayaab-dotcom/nayaab-dotcom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Builder | Problem Solver | Tech Enthusiast  
 
-Here are some ideas to get you started:
+I don’t just learn tech — I build real systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 What I Do
+
+-  Build AI-powered systems  
+-  Develop drone-based solutions (AURA project)  
+-  Work with IoT, sensors, and embedded systems  
+-  Create full-stack applications  
+-  Focus on real-world problem solving  
+
+---
+
+## 🔧 Skills & Tools
+
+- **Languages:** Python, JavaScript, C++  
+- **Hardware:** ESP32, GPS (Neo-6M / Neo-M8N), MQ2, BME280  
+- **Frameworks:** Node.js (add others only if real)  
+- **Tools:** Git, Arduino IDE, VS Code  
+- **Other:** RF Communication, ArduPilot  
+
+---
+
+## 🚀 Projects
+
+### 🔥 AURA — Autonomous Rescue System  
+> Drone-based disaster response system  
+
+- Detects survivors using sensors  
+- Identifies hazards (gas, heat, etc.)  
+- Real-time data transmission  
+- AI-based navigation (planned)  
+
+👉 https: https://github.com/nayaab-dotcom/aura-project
