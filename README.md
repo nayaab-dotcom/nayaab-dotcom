@@ -18,7 +18,7 @@ I don’t just learn tech — I build real systems.
 
 ## 🔧 Skills & Tools
 
-- **Languages:** Python, JavaScript, C++  
+- **Languages:** Python, JavaScript, C++ , HTML , CSS , 
 - **Hardware:** ESP32, GPS (Neo-6M / Neo-M8N), MQ2, BME280  
 - **Frameworks:** Node.js (add others only if real)  
 - **Tools:** Git, Arduino IDE, VS Code  
