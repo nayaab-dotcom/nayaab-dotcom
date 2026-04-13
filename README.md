@@ -14,7 +14,7 @@
 
 - **Languages:** Python, JavaScript, C++ , HTML , CSS , 
 - **Hardware:** ESP32, GPS (Neo-6M / Neo-M8N), MQ2, BME280  
-- **Frameworks:** Node.js (add others only if real)  
+- **Frameworks:** Node.js 
 - **Tools:** Git, Arduino IDE, VS Code  
 - **Other:** RF Communication, ArduPilot  
 
