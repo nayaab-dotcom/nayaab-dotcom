@@ -1,11 +1,5 @@
 # 👋 Hey, I'm Abhiraj 
 
-🚀 Builder | Problem Solver | Tech Enthusiast  
-
-I don’t just learn tech — I build real systems.
-
----
-
 ## 🧠 What I Do
 
 -  Build AI-powered systems  
